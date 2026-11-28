@@ -1,0 +1,52 @@
+/* NUVORA — Website theme tokens | Technology with intention. */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  color-scheme: light;
+  --nv-obsidian: #111820;
+  --nv-champagne: #D6B879;
+  --nv-ivory: #F4F0E7;
+  --nv-sage: #65716D;
+  --nv-paper: #FBFAF6;
+  --nv-ink: #202A30;
+  --nv-muted: #77817E;
+  --nv-line: #E7E4DC;
+  --nv-alert: #B75F50;
+  --nv-success: #527C68;
+  --nv-font-display: Georgia, 'Times New Roman', serif;
+  --nv-font-ui: 'Manrope', 'DM Sans', Arial, sans-serif;
+  --nv-radius-control: 9px;
+  --nv-radius-card: 16px;
+  --nv-radius-hero: 22px;
+  --nv-shadow-soft: 0 12px 36px rgba(17, 24, 32, .08);
+  --nv-space-1: 4px;
+  --nv-space-2: 8px;
+  --nv-space-3: 12px;
+  --nv-space-4: 16px;
+  --nv-space-6: 24px;
+  --nv-space-8: 32px;
+  --nv-space-12: 48px;
+  --nv-space-16: 64px;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--nv-ink);
+  background: var(--nv-paper);
+  font-family: var(--nv-font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, .nv-display { font-family: var(--nv-font-display); font-weight: 400; }
+a { color: inherit; }
+.nv-container { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+.nv-section { padding-block: clamp(64px, 9vw, 112px); }
+.nv-eyebrow { color: var(--nv-sage); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.nv-button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px; border: 1px solid transparent; border-radius: 999px; font: 600 14px var(--nv-font-ui); text-decoration: none; transition: transform .2s ease, background .2s ease; }
+.nv-button:hover { transform: translateY(-1px); }
+.nv-button-primary { color: var(--nv-ivory); background: var(--nv-obsidian); }
+.nv-button-accent { color: var(--nv-obsidian); background: var(--nv-champagne); }
+.nv-button-secondary { color: var(--nv-obsidian); background: transparent; border-color: var(--nv-line); }
+.nv-card { background: #fff; border: 1px solid var(--nv-line); border-radius: var(--nv-radius-card); box-shadow: var(--nv-shadow-soft); }
+:focus-visible { outline: 3px solid var(--nv-champagne); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }

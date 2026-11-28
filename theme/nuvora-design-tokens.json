@@ -1,0 +1,44 @@
+{
+  "brand": {
+    "name": "NUVORA",
+    "tagline": "Technology with intention.",
+    "domain": "nuvoratech.in",
+    "positioning": "A considered technology company building practical software for businesses."
+  },
+  "architecture": {
+    "parent": "NUVORA",
+    "product": "Attendly",
+    "endorsement": "A NUVORA product"
+  },
+  "colors": {
+    "obsidian": "#111820",
+    "champagne": "#D6B879",
+    "ivory": "#F4F0E7",
+    "sage": "#65716D",
+    "paper": "#FBFAF6",
+    "ink": "#202A30",
+    "muted": "#77817E",
+    "line": "#E7E4DC",
+    "alert": "#B75F50",
+    "success": "#527C68"
+  },
+  "typography": {
+    "display": "Georgia, Times New Roman, serif",
+    "ui": "Manrope, DM Sans, Arial, sans-serif"
+  },
+  "radii": {
+    "control": "9px",
+    "card": "16px",
+    "hero": "22px"
+  },
+  "spacing_px": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ]
+}

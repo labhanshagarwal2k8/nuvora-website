@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 140" role="img" aria-label="NUVORA — Technology with intention">
+  <rect width="660" height="140" fill="#FFFFFF"/>
+  <g transform="translate(18 10) scale(1.12)">
+    <g transform="translate(0,0)">
+  <path d="M18 82 L18 18 L35 18 L82 65 L82 18 L99 18 L99 82 L82 82 L35 35 L35 82 Z"
+        fill="none" stroke="#111820" stroke-width="0"/>
+  <path d="M18 82 V18 H35 L82 65 V18 H99 V82 H82 L35 35 V82 Z"
+        fill="#111820" fill-rule="evenodd"/>
+  <path d="M35 18 L35 35 L82 82 L99 82 L52 35 L52 18 Z"
+        fill="#111820" opacity="0.98"/>
+</g>
+  </g>
+  <text x="160" y="78" font-family="Montserrat, Avenir Next, Arial, sans-serif" font-size="48" font-weight="500" letter-spacing="8" fill="#111820">NUVORA</text>
+  
+</svg>

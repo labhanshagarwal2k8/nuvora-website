@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="NUVORA symbol">
+  <rect width="120" height="120" rx="18" fill="#F4F0E7"/>
+  <g transform="translate(0,0)">
+  <path d="M18 82 L18 18 L35 18 L82 65 L82 18 L99 18 L99 82 L82 82 L35 35 L35 82 Z"
+        fill="none" stroke="#111820" stroke-width="0"/>
+  <path d="M18 82 V18 H35 L82 65 V18 H99 V82 H82 L35 35 V82 Z"
+        fill="#111820" fill-rule="evenodd"/>
+  <path d="M35 18 L35 35 L82 82 L99 82 L52 35 L52 18 Z"
+        fill="#B99650" opacity="0.98"/>
+</g>
+</svg>
